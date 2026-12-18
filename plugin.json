@@ -1,0 +1,17 @@
+{
+  "name": "dgt-pdpd-consent-cookie-banner",
+  "displayName": "Thiết kế cơ chế xin sự đồng ý tách bạch, Cookie Banner và quyền xóa dữ liệu",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dgt-pdpd-consent-cookie-banner",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Thiết kế cơ chế xin sự đồng ý tách bạch, Cookie Banner và quyền xóa dữ liệu - Thiết kế luồng thu thập sự đồng ý (Consent) đúng chuẩn tự nguyện | AI Skill Luật Số & Dữ liệu",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill dgt-pdpd-consent-cookie-banner cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho dgt-pdpd-consent-cookie-banner"
+  ]
+}
